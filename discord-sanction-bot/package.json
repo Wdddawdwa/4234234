@@ -1,0 +1,22 @@
+{
+  "name": "discord-sanction-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for managing sanctions with persistent storage and role-based permissions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "check-token": "node scripts/check-token.js",
+    "demo": "node scripts/demo.js"
+  },
+  "keywords": ["discord", "bot", "sanctions", "moderation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
